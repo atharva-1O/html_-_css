@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  padding: 10px;
+  overflow: hidden;
+  
+  
+}
+
+.container1{
+  font-family: 'Trebuchet MS', sans-serif;
+  height: 100%;
+  width: 60%;
+  background-color: rgb(241, 198, 6);
+  padding-left: 30px;
+  position: relative;
+  border-radius: 10px;
+  box-shadow:  0px 2.5px 2px rgba(0, 0, 0, 0.2);
+
+
+}
+.container2{  
+  height: 100%;
+  width: 40%;
+  background-color: rgb(236, 230, 210);
+  border-radius: 10px;
+  box-shadow: 2px 3px 3px rgba(0, 0, 0, 0.2);
+}
+.container3{
+  width: 20%;
+  height: 40%;
+  scale: calc(1.6);
+  top: 30%;
+  bottom: 30%;
+  right: 20%;
+  position: absolute;
+  
+}
+h1{
+  font-size: 140px;
+  font-weight: 800;
+  margin: 20%;
+  
+  
+  font-family:'Trebuchet MS', sans-serif;
+  
+}
+h2{
+  margin-top: 10px;
+  font-size: 20px;
+  transform: translate(35%, -680%);
+  font-weight: 700;
+  
+}
+p{
+  font-family:'Trebuchet MS', sans-serif;
+  text-align:justify;
+  
+  font-size: 20px;
+  transform: translate(20%, -90%);
+  transform: translateZ(20%);
+  line-height: 30px;}
+
+.container4{
+  width: 70%;
+  height: 30%;
+  scale: calc(0.45);
+  position: absolute;
+  top:-5%;
+  left: -15%;
+}
